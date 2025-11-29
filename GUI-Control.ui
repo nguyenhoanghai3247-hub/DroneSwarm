@@ -1,0 +1,1577 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>761</width>
+    <height>595</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout_6">
+    <item>
+     <widget class="QFrame" name="frame">
+      <property name="maximumSize">
+       <size>
+        <width>3000</width>
+        <height>1000</height>
+       </size>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout">
+       <item>
+        <widget class="QFrame" name="frame_2">
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>50</height>
+          </size>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::StyledPanel</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Raised</enum>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayout_2">
+          <item>
+           <widget class="QLabel" name="label">
+            <property name="font">
+             <font>
+              <pointsize>14</pointsize>
+              <weight>75</weight>
+              <bold>true</bold>
+             </font>
+            </property>
+            <property name="styleSheet">
+             <string notr="true"/>
+            </property>
+            <property name="text">
+             <string>Drone swarm control panel</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QFrame" name="frame_3">
+         <property name="frameShape">
+          <enum>QFrame::StyledPanel</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Raised</enum>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayout_3">
+          <item>
+           <widget class="QFrame" name="frame_5">
+            <property name="frameShape">
+             <enum>QFrame::StyledPanel</enum>
+            </property>
+            <property name="frameShadow">
+             <enum>QFrame::Raised</enum>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_4" stretch="2,0">
+             <item>
+              <widget class="QFrame" name="frame_4">
+               <property name="maximumSize">
+                <size>
+                 <width>16777215</width>
+                 <height>100</height>
+                </size>
+               </property>
+               <property name="frameShape">
+                <enum>QFrame::StyledPanel</enum>
+               </property>
+               <property name="frameShadow">
+                <enum>QFrame::Raised</enum>
+               </property>
+               <layout class="QGridLayout" name="gridLayout">
+                <item row="2" column="3">
+                 <widget class="QProgressBar" name="pin_tello06">
+                  <property name="maximumSize">
+                   <size>
+                    <width>80</width>
+                    <height>30</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QProgressBar {
+    /* 1. KHUNG TỔNG THỂ */
+    border: 1px solid #2ECC71; /* Viền màu xanh lá */
+    border-radius: 10px; /* Bo góc */
+    background-color: #ECF0F1; /* Nền xám nhạt */
+    
+    /* 2. CĂN CHỈNH VĂN BẢN (Text) */
+    text-align: center; /* Căn giữa số phần trăm */
+    color: #34495E; /* Màu chữ */
+    height: 25px; /* Chiều cao thanh */
+}
+
+QProgressBar::chunk {
+    /* 3. PHẦN TIẾN TRÌNH (Chunk) */
+    background-color: #27AE60; /* Màu xanh lá đậm */
+    border-radius: 8px; /* Bo góc cho phần tiến trình */
+    
+    /* Hiệu ứng gradient (tùy chọn) */
+     background: qlineargradient(x1: 0, y1: 0, x2: 1, y2: 0, stop: 0 #27AE60, stop: 1 #2ECC71); 
+}</string>
+                  </property>
+                  <property name="value">
+                   <number>24</number>
+                  </property>
+                 </widget>
+                </item>
+                <item row="0" column="3">
+                 <widget class="QLabel" name="label_3">
+                  <property name="maximumSize">
+                   <size>
+                    <width>50</width>
+                    <height>80</height>
+                   </size>
+                  </property>
+                  <property name="text">
+                   <string>TELLO 06</string>
+                  </property>
+                 </widget>
+                </item>
+                <item row="2" column="0">
+                 <widget class="QProgressBar" name="pin_tello02">
+                  <property name="maximumSize">
+                   <size>
+                    <width>80</width>
+                    <height>30</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QProgressBar {
+    /* 1. KHUNG TỔNG THỂ */
+    border: 1px solid #2ECC71; /* Viền màu xanh lá */
+    border-radius: 10px; /* Bo góc */
+    background-color: #ECF0F1; /* Nền xám nhạt */
+    
+    /* 2. CĂN CHỈNH VĂN BẢN (Text) */
+    text-align: center; /* Căn giữa số phần trăm */
+    color: #34495E; /* Màu chữ */
+    height: 25px; /* Chiều cao thanh */
+}
+
+QProgressBar::chunk {
+    /* 3. PHẦN TIẾN TRÌNH (Chunk) */
+    background-color: #27AE60; /* Màu xanh lá đậm */
+    border-radius: 8px; /* Bo góc cho phần tiến trình */
+    
+    /* Hiệu ứng gradient (tùy chọn) */
+     background: qlineargradient(x1: 0, y1: 0, x2: 1, y2: 0, stop: 0 #27AE60, stop: 1 #2ECC71); 
+}</string>
+                  </property>
+                  <property name="value">
+                   <number>24</number>
+                  </property>
+                 </widget>
+                </item>
+                <item row="0" column="2">
+                 <widget class="QLabel" name="label_4">
+                  <property name="maximumSize">
+                   <size>
+                    <width>50</width>
+                    <height>80</height>
+                   </size>
+                  </property>
+                  <property name="text">
+                   <string>TELLO 04</string>
+                  </property>
+                 </widget>
+                </item>
+                <item row="0" column="4">
+                 <widget class="QLabel" name="label_2">
+                  <property name="maximumSize">
+                   <size>
+                    <width>50</width>
+                    <height>80</height>
+                   </size>
+                  </property>
+                  <property name="text">
+                   <string>TELLO 07</string>
+                  </property>
+                 </widget>
+                </item>
+                <item row="2" column="2">
+                 <widget class="QProgressBar" name="pin_tello04">
+                  <property name="maximumSize">
+                   <size>
+                    <width>80</width>
+                    <height>30</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QProgressBar {
+    /* 1. KHUNG TỔNG THỂ */
+    border: 1px solid #2ECC71; /* Viền màu xanh lá */
+    border-radius: 10px; /* Bo góc */
+    background-color: #ECF0F1; /* Nền xám nhạt */
+    
+    /* 2. CĂN CHỈNH VĂN BẢN (Text) */
+    text-align: center; /* Căn giữa số phần trăm */
+    color: #34495E; /* Màu chữ */
+    height: 25px; /* Chiều cao thanh */
+}
+
+QProgressBar::chunk {
+    /* 3. PHẦN TIẾN TRÌNH (Chunk) */
+    background-color: #27AE60; /* Màu xanh lá đậm */
+    border-radius: 8px; /* Bo góc cho phần tiến trình */
+    
+    /* Hiệu ứng gradient (tùy chọn) */
+     background: qlineargradient(x1: 0, y1: 0, x2: 1, y2: 0, stop: 0 #27AE60, stop: 1 #2ECC71); 
+}</string>
+                  </property>
+                  <property name="value">
+                   <number>24</number>
+                  </property>
+                 </widget>
+                </item>
+                <item row="2" column="4">
+                 <widget class="QProgressBar" name="pin_tello07">
+                  <property name="maximumSize">
+                   <size>
+                    <width>80</width>
+                    <height>30</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QProgressBar {
+    /* 1. KHUNG TỔNG THỂ */
+    border: 1px solid #2ECC71; /* Viền màu xanh lá */
+    border-radius: 10px; /* Bo góc */
+    background-color: #ECF0F1; /* Nền xám nhạt */
+    
+    /* 2. CĂN CHỈNH VĂN BẢN (Text) */
+    text-align: center; /* Căn giữa số phần trăm */
+    color: #34495E; /* Màu chữ */
+    height: 25px; /* Chiều cao thanh */
+}
+
+QProgressBar::chunk {
+    /* 3. PHẦN TIẾN TRÌNH (Chunk) */
+    background-color: #27AE60; /* Màu xanh lá đậm */
+    border-radius: 8px; /* Bo góc cho phần tiến trình */
+    
+    /* Hiệu ứng gradient (tùy chọn) */
+     background: qlineargradient(x1: 0, y1: 0, x2: 1, y2: 0, stop: 0 #27AE60, stop: 1 #2ECC71); 
+}</string>
+                  </property>
+                  <property name="value">
+                   <number>24</number>
+                  </property>
+                 </widget>
+                </item>
+                <item row="0" column="0">
+                 <widget class="QLabel" name="label_5">
+                  <property name="maximumSize">
+                   <size>
+                    <width>50</width>
+                    <height>80</height>
+                   </size>
+                  </property>
+                  <property name="text">
+                   <string>TELLO 02</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </widget>
+             </item>
+             <item>
+              <widget class="QFrame" name="frame_6">
+               <property name="frameShape">
+                <enum>QFrame::StyledPanel</enum>
+               </property>
+               <property name="frameShadow">
+                <enum>QFrame::Raised</enum>
+               </property>
+               <layout class="QGridLayout" name="gridLayout_2" rowstretch="2,0,0,0" columnstretch="2,0,0,0,0">
+                <item row="1" column="3" rowspan="3" colspan="2">
+                 <widget class="QFrame" name="frame_12">
+                  <property name="maximumSize">
+                   <size>
+                    <width>16777215</width>
+                    <height>16777215</height>
+                   </size>
+                  </property>
+                  <property name="frameShape">
+                   <enum>QFrame::StyledPanel</enum>
+                  </property>
+                  <property name="frameShadow">
+                   <enum>QFrame::Plain</enum>
+                  </property>
+                  <layout class="QGridLayout" name="gridLayout_5">
+                   <item row="10" column="0">
+                    <widget class="QLabel" name="label_20">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="text">
+                      <string>Tello07</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="1" column="2">
+                    <widget class="QLabel" name="label_16">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="text">
+                      <string>Custom</string>
+                     </property>
+                     <property name="alignment">
+                      <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="6" column="0" rowspan="3">
+                    <widget class="QLabel" name="label_18">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="text">
+                      <string>Tello04</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="4" column="0">
+                    <widget class="QLabel" name="label_17">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="text">
+                      <string>Tello02</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="9" column="0">
+                    <widget class="QLabel" name="label_19">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="text">
+                      <string>Tello06</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="10" column="4">
+                    <widget class="QSpinBox" name="tello07_z">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QSpinBox{
+	border: 1.5px solid #BDC3C7;
+	border-color: rgb(202, 202, 202);
+	border-radius: 5px;
+}
+QSpinBox:focus {
+	 border: 1px solid #3498DB; /* Viền xanh dương nổi bật */
+    background-color: #ECF0F1; /* Nền xám rất nhạt khi focus */
+}</string>
+                     </property>
+                     <property name="minimum">
+                      <number>-500</number>
+                     </property>
+                     <property name="maximum">
+                      <number>500</number>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="3" column="4">
+                    <widget class="QLabel" name="label_15">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="text">
+                      <string>Z (cm)</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="3" column="3">
+                    <widget class="QLabel" name="label_14">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="text">
+                      <string>Y (cm)</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="4" column="3">
+                    <widget class="QSpinBox" name="tello02_y">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QSpinBox{
+	border: 1.5px solid #BDC3C7;
+	border-color: rgb(202, 202, 202);
+	border-radius: 5px;
+}
+QSpinBox:focus {
+	 border: 1px solid #3498DB; /* Viền xanh dương nổi bật */
+    background-color: #ECF0F1; /* Nền xám rất nhạt khi focus */
+}</string>
+                     </property>
+                     <property name="minimum">
+                      <number>-500</number>
+                     </property>
+                     <property name="maximum">
+                      <number>500</number>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="4" column="2">
+                    <widget class="QSpinBox" name="tello02_x">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QSpinBox{
+	border: 1.5px solid #BDC3C7;
+	border-color: rgb(202, 202, 202);
+	border-radius: 5px;
+}
+QSpinBox:focus {
+	 border: 1px solid #3498DB; /* Viền xanh dương nổi bật */
+    background-color: #ECF0F1; /* Nền xám rất nhạt khi focus */
+}</string>
+                     </property>
+                     <property name="minimum">
+                      <number>-500</number>
+                     </property>
+                     <property name="maximum">
+                      <number>500</number>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="10" column="3">
+                    <widget class="QSpinBox" name="tello07_y">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QSpinBox{
+	border: 1.5px solid #BDC3C7;
+	border-color: rgb(202, 202, 202);
+	border-radius: 5px;
+}
+QSpinBox:focus {
+	 border: 1px solid #3498DB; /* Viền xanh dương nổi bật */
+    background-color: #ECF0F1; /* Nền xám rất nhạt khi focus */
+}</string>
+                     </property>
+                     <property name="minimum">
+                      <number>-500</number>
+                     </property>
+                     <property name="maximum">
+                      <number>500</number>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="10" column="2">
+                    <widget class="QSpinBox" name="tello07_x">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QSpinBox{
+	border: 1.5px solid #BDC3C7;
+	border-color: rgb(202, 202, 202);
+	border-radius: 5px;
+}
+QSpinBox:focus {
+	 border: 1px solid #3498DB; /* Viền xanh dương nổi bật */
+    background-color: #ECF0F1; /* Nền xám rất nhạt khi focus */
+}</string>
+                     </property>
+                     <property name="minimum">
+                      <number>-500</number>
+                     </property>
+                     <property name="maximum">
+                      <number>500</number>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="3" column="2">
+                    <widget class="QLabel" name="label_13">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="text">
+                      <string>X (cm)</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="1" column="4" rowspan="2">
+                    <widget class="QPushButton" name="thuchien">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QPushButton {
+    background-color: #1ABC9C; /* Nền màu xanh ngọc */
+    color: white;
+    border: 1px solid #16A085;
+    border-radius: 10px;
+    padding: 4px 10px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #16A085;
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Go</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="6" column="4" rowspan="2">
+                    <widget class="QSpinBox" name="tello04_z">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QSpinBox{
+	border: 1.5px solid #BDC3C7;
+	border-color: rgb(202, 202, 202);
+	border-radius: 5px;
+}
+QSpinBox:focus {
+	 border: 1px solid #3498DB; /* Viền xanh dương nổi bật */
+    background-color: #ECF0F1; /* Nền xám rất nhạt khi focus */
+}</string>
+                     </property>
+                     <property name="minimum">
+                      <number>-500</number>
+                     </property>
+                     <property name="maximum">
+                      <number>500</number>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="6" column="3" rowspan="2">
+                    <widget class="QSpinBox" name="tello04_y">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QSpinBox{
+	border: 1.5px solid #BDC3C7;
+	border-color: rgb(202, 202, 202);
+	border-radius: 5px;
+}
+QSpinBox:focus {
+	 border: 1px solid #3498DB; /* Viền xanh dương nổi bật */
+    background-color: #ECF0F1; /* Nền xám rất nhạt khi focus */
+}</string>
+                     </property>
+                     <property name="minimum">
+                      <number>-500</number>
+                     </property>
+                     <property name="maximum">
+                      <number>500</number>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="6" column="2" rowspan="2">
+                    <widget class="QSpinBox" name="tello04_x">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QSpinBox{
+	border: 1.5px solid #BDC3C7;
+	border-color: rgb(202, 202, 202);
+	border-radius: 5px;
+}
+QSpinBox:focus {
+	 border: 1px solid #3498DB; /* Viền xanh dương nổi bật */
+    background-color: #ECF0F1; /* Nền xám rất nhạt khi focus */
+}</string>
+                     </property>
+                     <property name="minimum">
+                      <number>-500</number>
+                     </property>
+                     <property name="maximum">
+                      <number>500</number>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="8" column="3" rowspan="2">
+                    <widget class="QSpinBox" name="tello06_y">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QSpinBox{
+	border: 1.5px solid #BDC3C7;
+	border-color: rgb(202, 202, 202);
+	border-radius: 5px;
+}
+QSpinBox:focus {
+	 border: 1px solid #3498DB; /* Viền xanh dương nổi bật */
+    background-color: #ECF0F1; /* Nền xám rất nhạt khi focus */
+}</string>
+                     </property>
+                     <property name="minimum">
+                      <number>-500</number>
+                     </property>
+                     <property name="maximum">
+                      <number>500</number>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="8" column="4" rowspan="2">
+                    <widget class="QSpinBox" name="tello06_z">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QSpinBox{
+	border: 1.5px solid #BDC3C7;
+	border-color: rgb(202, 202, 202);
+	border-radius: 5px;
+}
+QSpinBox:focus {
+	 border: 1px solid #3498DB; /* Viền xanh dương nổi bật */
+    background-color: #ECF0F1; /* Nền xám rất nhạt khi focus */
+}</string>
+                     </property>
+                     <property name="minimum">
+                      <number>-500</number>
+                     </property>
+                     <property name="maximum">
+                      <number>500</number>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="8" column="2" rowspan="2">
+                    <widget class="QSpinBox" name="tello06_x">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QSpinBox{
+	border: 1.5px solid #BDC3C7;
+	border-color: rgb(202, 202, 202);
+	border-radius: 5px;
+}
+QSpinBox:focus {
+	 border: 1px solid #3498DB; /* Viền xanh dương nổi bật */
+    background-color: #ECF0F1; /* Nền xám rất nhạt khi focus */
+}</string>
+                     </property>
+                     <property name="minimum">
+                      <number>-500</number>
+                     </property>
+                     <property name="maximum">
+                      <number>500</number>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="4" column="4">
+                    <widget class="QSpinBox" name="tello02_z">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QSpinBox{
+	border: 1.5px solid #BDC3C7;
+	border-color: rgb(202, 202, 202);
+	border-radius: 5px;
+}
+QSpinBox:focus {
+	 border: 1px solid #3498DB; /* Viền xanh dương nổi bật */
+    background-color: #ECF0F1; /* Nền xám rất nhạt khi focus */
+}</string>
+                     </property>
+                     <property name="minimum">
+                      <number>-500</number>
+                     </property>
+                     <property name="maximum">
+                      <number>500</number>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </widget>
+                </item>
+                <item row="0" column="0" rowspan="2">
+                 <widget class="QFrame" name="frame_7">
+                  <property name="maximumSize">
+                   <size>
+                    <width>500</width>
+                    <height>16777215</height>
+                   </size>
+                  </property>
+                  <property name="frameShape">
+                   <enum>QFrame::StyledPanel</enum>
+                  </property>
+                  <property name="frameShadow">
+                   <enum>QFrame::Plain</enum>
+                  </property>
+                  <layout class="QGridLayout" name="gridLayout_3">
+                   <item row="5" column="0">
+                    <widget class="QLabel" name="label_10">
+                     <property name="maximumSize">
+                      <size>
+                       <width>50</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="text">
+                      <string>IP_Tello04</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="12" column="2">
+                    <widget class="QLineEdit" name="ip_tello07">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QLineEdit {
+	border: 1.5px solid #BDC3C7;
+	border-color: rgb(202, 202, 202);
+	border-radius: 5px;
+}
+QLineEdit:focus {
+	 border: 1px solid #3498DB; /* Viền xanh dương nổi bật */
+    background-color: #ECF0F1; /* Nền xám rất nhạt khi focus */
+}</string>
+                     </property>
+                     <property name="placeholderText">
+                      <string>Enter the last IP number</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="9" column="2">
+                    <widget class="QLineEdit" name="ip_tello06">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QLineEdit {
+	border: 1.5px solid #BDC3C7;
+	border-color: rgb(202, 202, 202);
+	border-radius: 5px;
+}
+QLineEdit:focus {
+	 border: 1px solid #3498DB; /* Viền xanh dương nổi bật */
+    background-color: #ECF0F1; /* Nền xám rất nhạt khi focus */
+}</string>
+                     </property>
+                     <property name="placeholderText">
+                      <string>Enter the last IP number</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="2" column="2">
+                    <widget class="QLineEdit" name="ip_tello02">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QLineEdit {
+	border: 1.5px solid #BDC3C7;
+	border-color: rgb(202, 202, 202);
+	border-radius: 5px;
+}
+QLineEdit:focus {
+	 border: 1px solid #3498DB; /* Viền xanh dương nổi bật */
+    background-color: #ECF0F1; /* Nền xám rất nhạt khi focus */
+}</string>
+                     </property>
+                     <property name="placeholderText">
+                      <string>Enter the last IP number</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="2" column="0" colspan="2">
+                    <widget class="QLabel" name="label_7">
+                     <property name="maximumSize">
+                      <size>
+                       <width>50</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="text">
+                      <string>IP_Tello02</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="0" column="0" colspan="3">
+                    <widget class="QLabel" name="label_6">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>30</height>
+                      </size>
+                     </property>
+                     <property name="text">
+                      <string>Default IP: 172.20.10.x</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="5" column="2">
+                    <widget class="QLineEdit" name="ip_tello04">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QLineEdit {
+	border: 1.5px solid #BDC3C7;
+	border-color: rgb(202, 202, 202);
+	border-radius: 5px;
+}
+QLineEdit:focus {
+	 border: 1px solid #3498DB; /* Viền xanh dương nổi bật */
+    background-color: #ECF0F1; /* Nền xám rất nhạt khi focus */
+}</string>
+                     </property>
+                     <property name="placeholderText">
+                      <string>Enter the last IP number</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="13" column="2">
+                    <widget class="QPushButton" name="update_ip">
+                     <property name="maximumSize">
+                      <size>
+                       <width>80</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="contextMenuPolicy">
+                      <enum>Qt::DefaultContextMenu</enum>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QPushButton {
+    background-color: #1ABC9C; /* Nền màu xanh ngọc */
+    color: white;
+    border: 1px solid #16A085;
+    border-radius: 10px;
+    padding: 4px 10px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #16A085;
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Enter</string>
+                     </property>
+                     <property name="autoRepeatDelay">
+                      <number>0</number>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="12" column="0">
+                    <widget class="QLabel" name="label_9">
+                     <property name="maximumSize">
+                      <size>
+                       <width>50</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="text">
+                      <string>IP_Tello07</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="9" column="0">
+                    <widget class="QLabel" name="label_8">
+                     <property name="maximumSize">
+                      <size>
+                       <width>50</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="text">
+                      <string>IP_Tello06</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </widget>
+                </item>
+                <item row="2" column="0" rowspan="2">
+                 <widget class="QFrame" name="frame_10">
+                  <property name="maximumSize">
+                   <size>
+                    <width>500</width>
+                    <height>16777215</height>
+                   </size>
+                  </property>
+                  <property name="frameShape">
+                   <enum>QFrame::StyledPanel</enum>
+                  </property>
+                  <property name="frameShadow">
+                   <enum>QFrame::Plain</enum>
+                  </property>
+                  <layout class="QGridLayout" name="gridLayout_4">
+                   <property name="leftMargin">
+                    <number>10</number>
+                   </property>
+                   <property name="topMargin">
+                    <number>0</number>
+                   </property>
+                   <property name="rightMargin">
+                    <number>10</number>
+                   </property>
+                   <property name="bottomMargin">
+                    <number>0</number>
+                   </property>
+                   <item row="3" column="2">
+                    <widget class="QPushButton" name="right">
+                     <property name="maximumSize">
+                      <size>
+                       <width>70</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QPushButton {
+   
+	background-color: rgb(202, 202, 202);
+    color: white;
+    border: 2px solid #808080;
+    border-radius: 10px;
+    padding: 4px 7px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    
+	background-color: rgb(158, 158, 158);
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Right</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="3" column="0">
+                    <widget class="QPushButton" name="left">
+                     <property name="maximumSize">
+                      <size>
+                       <width>70</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QPushButton {
+    background-color: rgb(144, 144, 214);
+    color: white;
+    border: 2px solid #808080;
+    border-radius: 10px;
+    padding: 4px 7px;
+    font-weight: bold;
+}
+QPushButton:hover {
+	
+	
+	background-color: rgb(85, 85, 127);
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Left</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="3" column="1">
+                    <widget class="QPushButton" name="backward">
+                     <property name="maximumSize">
+                      <size>
+                       <width>70</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QPushButton {
+   
+	
+	background-color: rgb(255, 170, 127);
+    color: white;
+    border: 2px solid #808080;
+    border-radius: 10px;
+    padding: 4px 5px;
+    font-weight: bold;
+}
+QPushButton:hover {
+	background-color: rgb(221, 147, 110);
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Backward</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="0" column="1">
+                    <widget class="QPushButton" name="forward">
+                     <property name="maximumSize">
+                      <size>
+                       <width>70</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QPushButton {
+   
+	
+	background-color: rgb(0, 170, 255);
+    color: white;
+    border: 2px solid #808080;
+    border-radius: 10px;
+    padding: 4px 7px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    
+	background-color: rgb(0, 85, 255);
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Forward</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </widget>
+                </item>
+                <item row="0" column="3" colspan="2">
+                 <widget class="QFrame" name="frame_9">
+                  <property name="maximumSize">
+                   <size>
+                    <width>16777215</width>
+                    <height>16777215</height>
+                   </size>
+                  </property>
+                  <property name="frameShape">
+                   <enum>QFrame::StyledPanel</enum>
+                  </property>
+                  <property name="frameShadow">
+                   <enum>QFrame::Plain</enum>
+                  </property>
+                  <layout class="QVBoxLayout" name="verticalLayout_5">
+                   <item>
+                    <widget class="QLabel" name="label_12">
+                     <property name="text">
+                      <string>Log</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QTextEdit" name="Log">
+                     <property name="styleSheet">
+                      <string notr="true">QTextEdit{
+	border: 1.5px solid #BDC3C7;
+	border-color: rgb(202, 202, 202);
+	border-radius: 5px;
+}
+</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </widget>
+                </item>
+                <item row="2" column="1" rowspan="2">
+                 <widget class="QFrame" name="frame_11">
+                  <property name="maximumSize">
+                   <size>
+                    <width>150</width>
+                    <height>16777215</height>
+                   </size>
+                  </property>
+                  <property name="layoutDirection">
+                   <enum>Qt::LeftToRight</enum>
+                  </property>
+                  <property name="frameShape">
+                   <enum>QFrame::StyledPanel</enum>
+                  </property>
+                  <property name="frameShadow">
+                   <enum>QFrame::Plain</enum>
+                  </property>
+                  <layout class="QVBoxLayout" name="verticalLayout_7" stretch="0,0">
+                   <property name="spacing">
+                    <number>0</number>
+                   </property>
+                   <property name="leftMargin">
+                    <number>15</number>
+                   </property>
+                   <property name="topMargin">
+                    <number>0</number>
+                   </property>
+                   <property name="rightMargin">
+                    <number>10</number>
+                   </property>
+                   <property name="bottomMargin">
+                    <number>0</number>
+                   </property>
+                   <item>
+                    <widget class="QPushButton" name="up">
+                     <property name="maximumSize">
+                      <size>
+                       <width>100</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QPushButton {
+    background-color: #1ABC9C; /* Nền màu xanh ngọc */
+    color: white;
+    border: 1px solid #16A085;
+    border-radius: 10px;
+    padding: 4px 10px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #16A085;
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Up</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QPushButton" name="down">
+                     <property name="maximumSize">
+                      <size>
+                       <width>100</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QPushButton {
+    background-color: #1ABC9C; /* Nền màu xanh ngọc */
+    color: white;
+    border: 1px solid #16A085;
+    border-radius: 10px;
+    padding: 4px 10px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #16A085;
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Down</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </widget>
+                </item>
+                <item row="2" column="2" rowspan="2">
+                 <widget class="QFrame" name="frame_13">
+                  <property name="maximumSize">
+                   <size>
+                    <width>150</width>
+                    <height>16777215</height>
+                   </size>
+                  </property>
+                  <property name="frameShape">
+                   <enum>QFrame::StyledPanel</enum>
+                  </property>
+                  <property name="frameShadow">
+                   <enum>QFrame::Plain</enum>
+                  </property>
+                  <layout class="QVBoxLayout" name="verticalLayout_8">
+                   <property name="leftMargin">
+                    <number>15</number>
+                   </property>
+                   <property name="rightMargin">
+                    <number>0</number>
+                   </property>
+                   <item>
+                    <widget class="QPushButton" name="flip_f">
+                     <property name="maximumSize">
+                      <size>
+                       <width>80</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QPushButton {
+    background-color: #1ABC9C; /* Nền màu xanh ngọc */
+    color: white;
+    border: 1px solid #16A085;
+    border-radius: 10px;
+    padding: 4px 10px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #16A085;
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Flip_f</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QPushButton" name="flip_b">
+                     <property name="maximumSize">
+                      <size>
+                       <width>80</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QPushButton {
+    background-color: #1ABC9C; /* Nền màu xanh ngọc */
+    color: white;
+    border: 1px solid #16A085;
+    border-radius: 10px;
+    padding: 4px 10px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #16A085;
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Flip_b</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QPushButton" name="flip_r">
+                     <property name="maximumSize">
+                      <size>
+                       <width>80</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QPushButton {
+    background-color: #1ABC9C; /* Nền màu xanh ngọc */
+    color: white;
+    border: 1px solid #16A085;
+    border-radius: 10px;
+    padding: 4px 10px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #16A085;
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Flip_r</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QPushButton" name="flip_l">
+                     <property name="maximumSize">
+                      <size>
+                       <width>80</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QPushButton {
+    background-color: #1ABC9C; /* Nền màu xanh ngọc */
+    color: white;
+    border: 1px solid #16A085;
+    border-radius: 10px;
+    padding: 4px 10px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #16A085;
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Flip_l</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </widget>
+                </item>
+                <item row="0" column="1" rowspan="2" colspan="2">
+                 <widget class="QFrame" name="frame_8">
+                  <property name="maximumSize">
+                   <size>
+                    <width>16777215</width>
+                    <height>16777215</height>
+                   </size>
+                  </property>
+                  <property name="frameShape">
+                   <enum>QFrame::StyledPanel</enum>
+                  </property>
+                  <property name="frameShadow">
+                   <enum>QFrame::Plain</enum>
+                  </property>
+                  <layout class="QGridLayout" name="gridLayout_6">
+                   <property name="rightMargin">
+                    <number>9</number>
+                   </property>
+                   <item row="1" column="0">
+                    <widget class="QLabel" name="label_11">
+                     <property name="maximumSize">
+                      <size>
+                       <width>100</width>
+                       <height>20</height>
+                      </size>
+                     </property>
+                     <property name="text">
+                      <string>Route</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="3" column="1">
+                    <widget class="QPushButton" name="Line">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QPushButton {
+   
+	background-color: rgb(202, 202, 202);
+    color: white;
+    border: 2px solid #808080;
+    border-radius: 10px;
+padding: 4px 25px;
+    font-weight: bold;
+}
+QPushButton:hover {
+	background-color: rgb(158, 158, 158);
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Line</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="3" column="2">
+                    <widget class="QPushButton" name="up_100">
+                     <property name="maximumSize">
+                      <size>
+                       <width>100</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QPushButton {
+   
+	background-color: rgb(202, 202, 202);
+    color: white;
+    border: 2px solid #808080;
+    border-radius: 10px;
+    padding: 4px 15px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    
+	background-color: rgb(158, 158, 158);
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>up_100</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="2" column="1">
+                    <widget class="QPushButton" name="Square_xy">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QPushButton {
+   
+	background-color: rgb(202, 202, 202);
+    color: white;
+    border: 2px solid #808080;
+    border-radius: 10px;
+    padding: 4px 7px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    
+	background-color: rgb(158, 158, 158);
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Square_xy</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="1" column="1">
+                    <widget class="QPushButton" name="takeoff">
+                     <property name="maximumSize">
+                      <size>
+                       <width>16777215</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QPushButton {
+    background-color: #1ABC9C; /* Nền màu xanh ngọc */
+    color: white;
+    border: 1px solid #16A085;
+    border-radius: 10px;
+    padding: 4px 10px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #16A085;
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Takeoff</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="1" column="2">
+                    <widget class="QPushButton" name="stop">
+                     <property name="maximumSize">
+                      <size>
+                       <width>100</width>
+                       <height>16777215</height>
+                      </size>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QPushButton {
+	background-color: rgb(236, 157, 0);
+    color: white;
+    border: 1px solid #16A085;
+    border-radius: 10px;
+    padding: 4px 10px;
+    font-weight: bold;
+}
+QPushButton:hover {
+   
+	background-color: rgb(188, 125, 0);
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Land</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </widget>
+                </item>
+               </layout>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
